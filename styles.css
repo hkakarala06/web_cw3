@@ -1,0 +1,43 @@
+/* Exercise 1 & Global Styles */
+body {
+    color: darkred;
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+    padding: 20px;
+}
+
+/* Exercise 2: Answer Box with Box-Shadow */
+.answer-box {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+    margin-bottom: 20px;
+}
+
+/* Exercise 4: Song Lyrics Styles */
+.lyrics-section {
+    background-color: chocolate;
+    padding: 30px;
+    border-radius: 10px;
+}
+.artist { font-size: 14pt; font-family: Arial; font-weight: bold; color: moccasin; }
+.song-title { font-size: 14pt; font-family: Arial; font-weight: normal; color: khaki; }
+.album { font-size: 12pt; font-family: Arial; font-weight: normal; color: khaki; }
+.year { font-size: 12pt; font-family: Arial; font-weight: bold; color: ivory; }
+
+.verse {
+    font-size: 14pt; font-family: 'Trebuchet MS', sans-serif; font-weight: bold;
+    color: gold; margin-left: 2cm; margin-right: 2cm;
+}
+.chorus {
+    font-size: 14pt; font-family: 'Trebuchet MS', sans-serif; font-weight: bold;
+    font-style: italic; color: gold; margin-left: 4cm; margin-right: 4cm;
+}
+
+/* Exercise 5: Table Styles */
+table { width: 100%; border-collapse: collapse; background: white; margin-top: 20px; }
+th, td { border: 1px solid #333; padding: 12px; text-align: center; }
+th { background-color: #333; color: white; }
